@@ -1,0 +1,15 @@
+{
+  "sites": [
+    {
+      "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod/at/json/",
+      "filterable": 1,
+      "key": "bfzy",
+      "name": "暴风资源",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 1
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
