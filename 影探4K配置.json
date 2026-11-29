@@ -37,6 +37,15 @@
       "type": 3
     },
     {
+      "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C.py",
+      "filterable": 1,
+      "key": "咕噜",
+      "name": "咕噜4K",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+    {
       "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/Kishuto.py",
       "filterable": 1,
       "key": "Kishuto",
