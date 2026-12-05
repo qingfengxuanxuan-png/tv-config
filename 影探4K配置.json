@@ -2,6 +2,12 @@
   "parses": [],
   "lives": [
     {
+      "name": "Klubnichka",
+      "type": 0,
+      "url": "http://192.168.3.232:8899/klubnichka.m3u",
+      "playerType": 1
+    },
+    {
       "name": "港台精选",
       "type": 0,
       "url": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/hktw-live.m3u",
