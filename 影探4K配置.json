@@ -8,6 +8,12 @@
       "playerType": 1
     },
     {
+      "name": "Klubnichka Pub",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/klubnichka-pub.m3u",
+      "playerType": 1
+    },
+    {
       "name": "港台精选",
       "type": 0,
       "url": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/hktw-live.m3u",
