@@ -14,21 +14,9 @@
       "playerType": 1
     },
     {
-      "name": "成人-vodtv",
-      "type": 0,
-      "url": "https://iptv.vodtv.cn/y_a.m3u",
-      "playerType": 1
-    },
-    {
       "name": "成人-AdultIPTV",
       "type": 0,
       "url": "https://raw.githubusercontent.com/FRANKASEE/tviptv/Files/Adult.m3u",
-      "playerType": 1
-    },
-    {
-      "name": "成人-ADULT",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/reklamalinir/M3U-1/master/m3u%20playlists/ADULT.m3u",
       "playerType": 1
     },
     {
