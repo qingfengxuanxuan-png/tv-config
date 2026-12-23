@@ -184,6 +184,8 @@ class Spider(BaseSpider):
                 if cfg.get("shares"):
                     self.shares = cfg["shares"]
                 self.token = str(cfg.get("token") or "")
+                if not self.token and cfg.get("token_enc"):
+                    self.token = _dec(cfg["token_enc"], "feiyu-wopan-2026")
         except Exception:
             pass
         self._cache = {}

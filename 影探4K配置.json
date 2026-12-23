@@ -133,7 +133,8 @@
       "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/%E8%81%94%E9%80%9A%E4%BA%91.py",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 0,
+      "ext": "{\"token_enc\": \"03p8+IATnF6GK9qxS1/HZC23fb7OC0ScQrbx5YwN8VXVIddFOVk5Nv+2sDDf9uAn\"}"
     }
   ]
 }
