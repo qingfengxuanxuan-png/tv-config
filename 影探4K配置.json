@@ -126,14 +126,6 @@
       "changeable": 1
     },
     {
-      "key": "视觉┃线路",
-      "name": "视觉┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/视觉.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
       "key": "袋鼠┃线路",
       "name": "袋鼠┃线路",
       "type": 3,
@@ -222,30 +214,6 @@
       "changeable": 1
     },
     {
-      "key": "太乙┃线路",
-      "name": "太乙┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/太乙.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "悟空┃线路",
-      "name": "悟空┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/悟空.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "神马┃线路",
-      "name": "神马┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/神马.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
       "key": "皮皮┃线路",
       "name": "皮皮┃线路",
       "type": 3,
@@ -307,14 +275,6 @@
       "name": "美剧┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/美剧.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "哇哇┃线路",
-      "name": "哇哇┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/哇哇.py",
       "timeout": 6,
       "changeable": 1
     },
@@ -391,14 +351,6 @@
       "changeable": 1
     },
     {
-      "key": "五八┃线路",
-      "name": "五八┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/五八.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
       "key": "兄弟┃线路",
       "name": "兄弟┃线路",
       "type": 3,
@@ -419,14 +371,6 @@
       "name": "剧OK┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/剧OK.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "骚火┃线路",
-      "name": "骚火┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/骚火.py",
       "timeout": 6,
       "changeable": 1
     },
@@ -459,14 +403,6 @@
       "name": "观风┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/观风.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "山楂┃线路",
-      "name": "山楂┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/山楂.py",
       "timeout": 6,
       "changeable": 1
     },
@@ -507,14 +443,6 @@
       "name": "蛋挞┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/蛋挞.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "威视┃线路",
-      "name": "威视┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/威视.py",
       "timeout": 6,
       "changeable": 1
     },
@@ -603,22 +531,6 @@
       "name": "米方┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/米方.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "喜福┃线路",
-      "name": "喜福┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/喜福.py",
-      "timeout": 6,
-      "changeable": 1
-    },
-    {
-      "key": "悟圣┃线路",
-      "name": "悟圣┃线路",
-      "type": 3,
-      "api": "https://gitee.com/EE99/11/raw/master/py/悟圣.py",
       "timeout": 6,
       "changeable": 1
     },
