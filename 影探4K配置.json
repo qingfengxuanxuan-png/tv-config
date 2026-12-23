@@ -17,7 +17,8 @@
       "name": "影探·4K",
       "quickSearch": 1,
       "searchable": 1,
-      "type": 3
+      "type": 3,
+      "timeout": 15
     },
     {
       "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C.py",
@@ -26,7 +27,8 @@
       "name": "咕噜4K",
       "quickSearch": 1,
       "searchable": 1,
-      "type": 3
+      "type": 3,
+      "timeout": 15
     },
     {
       "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/Kishuto.py",
@@ -35,7 +37,8 @@
       "name": "Kishuto·聚合",
       "quickSearch": 1,
       "searchable": 1,
-      "type": 3
+      "type": 3,
+      "timeout": 15
     },
     {
       "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/%E6%B2%B3%E8%B1%9A.py",
@@ -44,7 +47,8 @@
       "name": "河豚",
       "quickSearch": 1,
       "searchable": 1,
-      "type": 3
+      "type": 3,
+      "timeout": 15
     },
     {
       "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90.py",
@@ -53,7 +57,8 @@
       "name": "酷我音乐",
       "quickSearch": 1,
       "searchable": 1,
-      "type": 3
+      "type": 3,
+      "timeout": 15
     },
     {
       "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod/at/json/",
@@ -99,14 +104,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "{\"token_enc\": \"03p8+IATnF6GK9qxS1/HZC23fb7OC0ScQrbx5YwN8VXVIddFOVk5Nv+2sDDf9uAn\"}"
+      "ext": "{\"token_enc\": \"03p8+IATnF6GK9qxS1/HZC23fb7OC0ScQrbx5YwN8VXVIddFOVk5Nv+2sDDf9uAn\"}",
+      "timeout": 15
     },
     {
       "key": "初见┃线路",
       "name": "初见┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/初见.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -114,7 +120,7 @@
       "name": "剧屋┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/剧屋.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -122,7 +128,7 @@
       "name": "奈非┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/奈非.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -130,7 +136,7 @@
       "name": "袋鼠┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/袋鼠.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -138,7 +144,7 @@
       "name": "嘀嗒┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/嘀嗒.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -146,7 +152,7 @@
       "name": "可可┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/可可.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -154,7 +160,7 @@
       "name": "豆花┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/豆花.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -162,7 +168,7 @@
       "name": "千千┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/千千.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -170,7 +176,7 @@
       "name": "八零┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/八零.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -178,7 +184,7 @@
       "name": "青春┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/青春.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -186,7 +192,7 @@
       "name": "麒麟┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/麒麟.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -194,7 +200,7 @@
       "name": "奇点┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/奇点.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -202,7 +208,7 @@
       "name": "枝枝┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/枝枝.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -210,7 +216,7 @@
       "name": "柯南┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/柯南.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -219,7 +225,7 @@
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/皮皮.py",
       "ext": "http://43.248.117.123:4680",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -227,7 +233,7 @@
       "name": "布布┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/布布.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -235,7 +241,7 @@
       "name": "4K┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/4K.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -243,7 +249,7 @@
       "name": "蝶卡┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/蝶卡.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -251,7 +257,7 @@
       "name": "低端┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/低端.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -259,7 +265,7 @@
       "name": "茶杯┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/茶杯.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -267,7 +273,7 @@
       "name": "韩圈┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/韩圈.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -275,7 +281,7 @@
       "name": "美剧┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/美剧.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -283,7 +289,7 @@
       "name": "热播┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/热播.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -291,7 +297,7 @@
       "name": "金牌┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/金牌.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -299,7 +305,7 @@
       "name": "瓜子┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/瓜子.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -307,7 +313,7 @@
       "name": "努努┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/努努.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -315,7 +321,7 @@
       "name": "多瑙┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/多瑙.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -323,7 +329,7 @@
       "name": "泥视┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/泥视.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -331,7 +337,7 @@
       "name": "奇优┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/奇优.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -339,7 +345,7 @@
       "name": "永乐┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/永乐.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -347,7 +353,7 @@
       "name": "麦田┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/麦田.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -355,7 +361,7 @@
       "name": "兄弟┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/兄弟.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -363,7 +369,7 @@
       "name": "追光┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/追光.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -371,7 +377,7 @@
       "name": "剧OK┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/剧OK.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -379,7 +385,7 @@
       "name": "壹帆┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/壹帆.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -387,7 +393,7 @@
       "name": "麻花┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/麻花.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -395,7 +401,7 @@
       "name": "星河┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/星河.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -403,7 +409,7 @@
       "name": "观风┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/观风.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -411,7 +417,7 @@
       "name": "农民┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/农民.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -419,7 +425,7 @@
       "name": "七猫┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/七猫.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -427,7 +433,7 @@
       "name": "星辰┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/星辰.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -435,7 +441,7 @@
       "name": "华数┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/华数.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -443,7 +449,7 @@
       "name": "蛋挞┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/蛋挞.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -451,7 +457,7 @@
       "name": "毒舌┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/毒舌.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -459,7 +465,7 @@
       "name": "456┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/456.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -467,7 +473,7 @@
       "name": "七味┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/七味.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -475,7 +481,7 @@
       "name": "八天┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/八天.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -483,7 +489,7 @@
       "name": "映像┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/映像.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -491,7 +497,7 @@
       "name": "咖啡┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/咖啡.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -499,7 +505,7 @@
       "name": "熊猫┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/熊猫.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -507,7 +513,7 @@
       "name": "哔哩┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/哔哩.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -515,7 +521,7 @@
       "name": "聚合┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/聚合.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -523,7 +529,7 @@
       "name": "动漫┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/动漫.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -531,7 +537,7 @@
       "name": "米方┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/米方.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -539,7 +545,7 @@
       "name": "星芽┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/星芽.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -547,7 +553,7 @@
       "name": "河马┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/河马.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     },
     {
@@ -555,7 +561,7 @@
       "name": "短剧┃线路",
       "type": 3,
       "api": "https://gitee.com/EE99/11/raw/master/py/短剧.py",
-      "timeout": 6,
+      "timeout": 15,
       "changeable": 1
     }
   ]
