@@ -602,7 +602,10 @@
       "hosts": [
         "bfzy",
         "fengbao",
-        "bfzycdn"
+        "bfzycdn",
+        "rrcdnbf",
+        "baofeng",
+        "cdnbf"
       ],
       "regex": [
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3(?:\\.0+)?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
