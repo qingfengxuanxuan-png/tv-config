@@ -155,6 +155,8 @@ UA = "okhttp/4.12.0"
 
 DEFAULT_SHARES = [
     {"name": "仙逆 4K", "url": "https://pan.wo.cn/s/1l0A7W16261", "code": ""},
+    {"name": "黑太阳73", "url": "https://pan.wo.cn/s/1o0j6C98455", "code": ""},
+    {"name": "斗罗大陆2 第14集 4K", "url": "https://pan.wo.cn/s/1r0j7K41185", "code": ""},
 ]
 
 def _enc(plain, secret):
