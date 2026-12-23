@@ -2,46 +2,11 @@
   "parses": [],
   "lives": [
     {
-      "name": "Klubnichka",
+      "name": "综合直播",
       "type": 0,
-      "url": "https://live.vk51888.dpdns.org/klubnichka.m3u",
-      "playerType": 1
-    },
-    {
-      "name": "Klubnichka Pub",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/klubnichka-pub.m3u",
-      "playerType": 1
-    },
-    {
-      "name": "成人-AdultIPTV",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/adult-iptv.m3u",
-      "playerType": 1
-    },
-    {
-      "name": "港台精选",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/hktw-live.m3u",
-      "playerType": 1
-    },
-    {
-      "name": "综合大列表",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/807080747/zv/refs/heads/main/suale.txt",
-      "playerType": 1
-    },
-    {
-      "name": "香港完整列表",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
-      "playerType": 1
-    },
-    {
-      "name": "台湾完整列表",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-      "playerType": 1
+      "playerType": 2,
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang) "
     }
   ],
   "sites": [
