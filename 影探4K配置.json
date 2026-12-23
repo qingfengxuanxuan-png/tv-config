@@ -125,6 +125,15 @@
       "quickSearch": 1,
       "searchable": 1,
       "type": 1
+    },
+    {
+      "key": "wopan",
+      "name": "联通云",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/%E8%81%94%E9%80%9A%E4%BA%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ]
 }
