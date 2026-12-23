@@ -654,7 +654,7 @@
         "*"
       ],
       "regex": [
-        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:(?:3|5|6\\.433333|6\\.666667|10|15)(?:\\.0+)?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:(?:3|4|5|6\\.433333|6\\.666667|8|10|12|15|20)(?:\\.0+)?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
         "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
       ]
     }
