@@ -97,6 +97,16 @@
       "type": 1
     },
     {
+      "api": "https://raw.githubusercontent.com/qingfengxuanxuan-png/tv-config/main/pipigou.py",
+      "filterable": 1,
+      "key": "pipigou",
+      "name": "皮皮狗影视",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3,
+      "timeout": 15
+    },
+    {
       "key": "wopan",
       "name": "联通云",
       "type": 3,
