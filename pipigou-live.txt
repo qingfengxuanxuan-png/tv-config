@@ -8,7 +8,6 @@ CCTV2,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=6b47fd412b0a177352
 CCTV2,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=6b47fd412b0a177352fb4db7ca425f&i=1
 CCTV2,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=6b47fd412b0a177352fb4db7ca425f&i=2
 CCTV2,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=6b47fd412b0a177352fb4db7ca425f&i=3
-CCTV2,http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub
 CCTV3,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=45a59f0bb7e612daffcba559d0c23e&i=0
 CCTV3,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=45a59f0bb7e612daffcba559d0c23e&i=1
 CCTV3,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=45a59f0bb7e612daffcba559d0c23e&i=2
@@ -78,7 +77,6 @@ CCTV15,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f5a483d93ae39b33d
 CCTV15,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f5a483d93ae39b33ddbd16428e692d&i=1
 CCTV15,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f5a483d93ae39b33ddbd16428e692d&i=2
 CCTV15,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f5a483d93ae39b33ddbd16428e692d&i=3
-CCTV15,http://38.75.136.137:98/gslb/dsdqpub/cctv15hd.m3u8?auth=testpub
 CCTV16,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=7097560760ae23a7b477b03b702c92&i=0
 CCTV16,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=7097560760ae23a7b477b03b702c92&i=1
 CCTV16,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=7097560760ae23a7b477b03b702c92&i=2
@@ -105,9 +103,7 @@ CCTV-4K超高清,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 CCTV-8K超高清,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 中国教育1HD,http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 中国教育2,http://38.75.136.137:98/gslb/dsdqpub/cetv2.m3u8?auth=testpub
-中国教育3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 中国教育4,http://38.75.136.137:98/gslb/dsdqpub/cetv4.m3u8?auth=testpub
-早期教育,http://38.75.136.137:98/gslb/dsdqpub/zqjy.m3u8?auth=testpub
 CHC动作电影,http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 CHC影迷电影,http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
 CHC家庭影院,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
